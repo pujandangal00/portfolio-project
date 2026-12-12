@@ -1,0 +1,9 @@
+{
+    "pujan":
+    {
+        "local_server":"True",
+        "local_uri":"mysql+pymysql://root:@localhost/mydatabase",
+        "prod_uri":"mysql+pymysql://root:@localhost/mydatabase"
+
+    }
+}

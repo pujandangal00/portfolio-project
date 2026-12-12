@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{% block title%}Practice Projects {% endblock %}</title>
+	<link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+
+</head>
+<body>
+	<div class="main">
+		
+		<!--<video autoplay muted loop playsinline>
+			<source src="{{url_for('static',filename='images/17268993_3840_2160_30fps.mp4')}}" type="video/mp4">
+		</video>-->
+		<div class="navbar">
+			<div class="icon">
+				<h2 class="logo">P.D</h2>
+
+				<div class="menu">
+					<ul>
+						<li><a href="#home"> Home</a></li>
+						<li><a href="#about"> About</a></li>
+						<li><a href="#skill"> Skills</a></li>
+						<li><a href="#gallary"> Gallary</a></li>
+						<li><a href="#acchivement"> Acchivements</a></li>
+
+						
+
+					</ul>
+				</div>
+			</div>
+			{% block content %}{% endblock %}
+
+			
+		</div>
+		
+		
+	</div>
+	
+	
+
+</body>
+</html>
