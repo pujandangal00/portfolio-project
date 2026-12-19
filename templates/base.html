@@ -1,44 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>{% block title%}Practice Projects {% endblock %}</title>
-	<link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
-
+	<title>{% block title %}Practice Projects{% endblock %}</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-	<div class="main">
-		
-		<!--<video autoplay muted loop playsinline>
-			<source src="{{url_for('static',filename='images/17268993_3840_2160_30fps.mp4')}}" type="video/mp4">
-		</video>-->
-		<div class="navbar">
-			<div class="icon">
-				<h2 class="logo">P.D</h2>
+	<header class="site-header">
+		<a class="logo" href="#home" aria-label="Pujan Dangal, back to top">P.D</a>
+		<nav aria-label="Main">
+			<a href="#about">About</a>
+			<a href="#skill">Skills</a>
+			<a href="#gallary">Gallery</a>
+			<a href="#acchivement">Achievements</a>
+		</nav>
+	</header>
 
-				<div class="menu">
-					<ul>
-						<li><a href="#home"> Home</a></li>
-						<li><a href="#about"> About</a></li>
-						<li><a href="#skill"> Skills</a></li>
-						<li><a href="#gallary"> Gallary</a></li>
-						<li><a href="#acchivement"> Acchivements</a></li>
+	<main>
+		{% block content %}{% endblock %}
+	</main>
 
-						
-
-					</ul>
-				</div>
-			</div>
-			{% block content %}{% endblock %}
-
-			
-		</div>
-		
-		
-	</div>
-	
-	
-
+	<footer class="site-footer">
+		<p>Pujan Dangal, Imadol, Lalitpur</p>
+	</footer>
 </body>
 </html>

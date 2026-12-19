@@ -1,9 +1,39 @@
+{# Edit these lists to match your real skills. #}
+{# Core skills: (title, short description) #}
+{% set core_skills = [
+    ('Group project management', 'Planning tasks, sharing work fairly and keeping the team on schedule.'),
+    ('Teamwork', 'Clear communication and steady collaboration to reach a shared goal.'),
+    ('AI software', 'Using AI tools to help a company work faster and grow.'),
+] %}
+{# Tools: just names #}
+{% set tools = ['Python', 'Flask', 'HTML', 'CSS', 'Git'] %}
 
-<div class="skill">
-	<div class="discription">
-		<p class="detail">
-			Hii have skill to handle the group Project very efficiently.
-			I can work in a team and can grwo up your company with Ai softwares
-		</p>
-	</div>
+<div class="skills">
+    <header class="skills-intro">
+        <h2 class="skills-title">Skills</h2>
+    </header>
+
+    <div class="skill">
+        <div class="discription">
+            <p class="detail">
+                Hi, I'm skilled at leading group projects efficiently. I work well in a team,
+                and I can help your company grow with AI software.
+            </p>
+        </div>
+
+        <ul class="skills-core">
+            {% for title, text in core_skills %}
+            <li class="skills-card">
+                <h3>{{ title }}</h3>
+                <p>{{ text }}</p>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+    <ul class="skills-tools" aria-label="Tools I use">
+        {% for tool in tools %}
+        <li>{{ tool }}</li>
+        {% endfor %}
+    </ul>
 </div>

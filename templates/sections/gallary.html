@@ -1,3 +1,26 @@
-<div class="pics">
-	<img src="{{url_for('static',filename='images/IMG_E5449.jpg')}}" class="img" width="200px">
+{# Add a photo by adding one more line to this list: (filename, caption, alt text) #}
+{% set photos = [
+    ('IMG_E5449.jpg', 'Pujan Dangal', 'Black and white portrait of Pujan Dangal outdoors'),
+] %}
+
+<div class="gallery">
+    <header class="gallery-intro">
+        <h2 class="gallery-title">Gallery</h2>
+        <p class="gallery-lead">
+            A small collection of moments from my learning journey: projects I built,
+            events I joined, and the places where ideas turned into working code.
+        </p>
+        <p class="gallery-note">
+            
+        </p>
+    </header>
+
+    <div class="pics">
+        {% for file, caption, alt in photos %}
+        <figure class="pic">
+            <img src="{{ url_for('static', filename='images/WhatsApp Image 2026-12-19 at 1.50.29 PM.jpg') }}" alt="..." class="img" loading="lazy">
+            <figcaption>{{ caption }}</figcaption>
+        </figure>
+        {% endfor %}
+    </div>
 </div>

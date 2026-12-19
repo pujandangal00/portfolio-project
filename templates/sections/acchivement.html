@@ -1,0 +1,29 @@
+{# Add an achievement by adding one more line: (year, title, details) #}
+{% set achievements = [
+    ('2025', 'My first achievement: a calculator', 'I built a simple calculator using C++.'),
+    ('2026', 'Second, I learned to make a webpage', 'I built a simple, working website.'),
+] %}
+
+<div class="achievements">
+    <header class="ach-intro">
+        <h2 class="ach-title">Achievements</h2>
+        <p class="ach-lead">
+            Milestones from my tech journey: certificates earned, projects shipped,
+            and challenges I worked through along the way.
+        </p>
+    </header>
+
+    
+
+    <ul class="ach-list">
+        {% for year, title, details in achievements %}
+        <li class="ach-item">
+            <span class="ach-year">{{ year }}</span>
+            <div class="ach-body">
+                <h3>{{ title }}</h3>
+                <p>{{ details }}</p>
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</div>

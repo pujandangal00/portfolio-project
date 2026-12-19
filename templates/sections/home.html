@@ -1,12 +1,16 @@
-
-			<div class="intro-section">
-				<div class="content">
-				<p class="para">Hi, I'm Pujan Dangal, a Computer Engineering student from Hetauda, currently based in Imadol, who is learning Flask and turning what I study into real web projects. </p></div>
-			
-			<img src="{{url_for('static',filename='images/pd.jpg')}}"  class="profile-img" alt="Pujan Dangal" width="200">
-		</div>
-		
-
-		
-		
-	
+<div class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm Pujan Dangal.</h1>
+        <p class="hero-lead">
+            I'm a Computer Engineering student from Hetauda, based in Imadol. I'm learning Flask
+            and turning what I study into real web projects.
+        </p>
+        <div class="hero-actions">
+            <a class="btn btn-solid" href="#about">About me</a>
+            <a class="btn btn-line" href="#skill">My skills</a>
+        </div>
+    </div>
+    <div class="hero-photo">
+        <img src="{{ url_for('static', filename='images/pd.jpg') }}" alt="Pujan Dangal smiling" width="340" height="425">
+    </div>
+</div>
